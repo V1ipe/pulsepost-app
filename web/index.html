@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PulsePost — ارفع أداء محتواك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>PulsePost</h1>
+      <p>أفضل أوقات للنشر + كابشن ذكي + هاشتاقات جاهزة — في ثوانٍ.</p>
+      <a class="btn primary" href="#app">جرّب الآن مجانًا</a>
+    </div>
+  </header>
+
+  <main class="container" id="app">
+    <section class="card">
+      <h2>المدخلات</h2>
+      <div class="grid">
+        <label>التخصص (نِتش):
+          <select id="niche">
+            <option value="business">بيزنس</option>
+            <option value="fitness">فتنس</option>
+            <option value="crypto">كريبتو</option>
+            <option value="psychology">علم نفس</option>
+          </select>
+        </label>
+        <label>اللغة:
+          <select id="language">
+            <option value="ar">العربية</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <label>النبرة:
+          <select id="tone">
+            <option value="assertive">حازمة</option>
+            <option value="friendly">ودّية</option>
+            <option value="story">قَصصية</option>
+          </select>
+        </label>
+        <label>عرضك/رسالتك (للـكابشن):
+          <input id="offer" placeholder="مثال: دليل مجاني للربح من الإنترنت" />
+        </label>
+        <label>CTA (دعوة لاتخاذ إجراء):
+          <input id="cta" placeholder="اضغط الرابط بالبايو" value="اضغط الرابط بالبايو" />
+        </label>
+        <label>كلمات إضافية للهاشتاقات (اختياري):
+          <input id="extra" placeholder="مثال: Saudi, Riyadh" />
+        </label>
+      </div>
+      <button class="btn" id="analyze">حلّل وأنشئ</button>
+      <p class="hint">* تقدر لاحقًا تلصق بيانات منشوراتك لذكاء أعلى. الآن نشتغل على أفضل الممارسات + أي بيانات تقدمها.</p>
+    </section>
+
+    <section class="grid two-col">
+      <div class="card">
+        <h3>أفضل أوقات للنشر (بتوقيت الرياض)</h3>
+        <ul id="times"></ul>
+      </div>
+      <div class="card">
+        <h3>هاشتاقات مقترحة</h3>
+        <textarea id="tags" rows="6" readonly></textarea>
+        <button class="btn small" id="copyTags">نسخ الهاشتاقات</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>كابشن جاهز</h3>
+      <textarea id="caption" rows="5" readonly></textarea>
+      <button class="btn small" id="copyCaption">نسخ الكابشن</button>
+    </section>
+
+    <section class="card pro">
+      <h3>فعّل النسخة الاحترافية</h3>
+      <p>مخرجات أطول + قوالب جاهزة + أفكار محتوى يومية.</p>
+      <button class="btn primary" id="goPro">اشترك الآن</button>
+      <p class="tiny">* Stripe اختياري – فعّل المفاتيح في <code>.env</code> لبوابة الدفع.</p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© 2025 PulsePost — صنعناه بنَفَس سعودي.</p>
+  </footer>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
